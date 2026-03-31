@@ -1,2 +1,6 @@
 project version1
+<<<<<<< HEAD
 branch1 change
+=======
+branch2 change
+>>>>>>> branch2
